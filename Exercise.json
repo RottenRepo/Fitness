@@ -1,34 +1,49 @@
 {
   "exercises": [
     {
-      "name": "Push-ups",
+      "name": "Push Up",
       "muscles": ["chest", "triceps", "shoulders"],
       "kcal_per_set": 6,
-      "details": "Keep your body in a straight line.",
-      "image": "images/pushups.jpg"
+      "steps": [
+        "Place your hands slightly wider than your shoulders",
+        "Keep your body straight from head to heels",
+        "Lower your chest towards the floor",
+        "Press back up"
+      ],
+      "tips": "Don't let your hips sag.",
+      "media": [
+        {"type": "image", "title": "Start position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/0.jpg"},
+        {"type": "image", "title": "End position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/1.jpg"}
+      ]
     },
     {
-      "name": "Running",
-      "muscles": ["legs", "cardio"],
-      "kcal_per_min": 10,
-      "details": "Steady pace. Log minutes per set."
+      "name": "Bodyweight Squat",
+      "muscles": ["quadriceps", "glutes"],
+      "kcal_per_set": 7,
+      "steps": [
+        "Stand with your feet shoulder-width apart",
+        "Push your hips back and bend your knees",
+        "Go down as far as you comfortably can",
+        "Stand back up through your heels"
+      ],
+      "media": [
+        {"type": "image", "title": "Start position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Squat/0.jpg"},
+        {"type": "image", "title": "End position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Squat/1.jpg"}
+      ]
     },
     {
-      "name": "Squats",
-      "muscles": ["quads", "glutes", "hamstrings"],
-      "kcal_per_min": 6,
-      "kcal_per_set": 9
-    },
-    {
-      "name": "Plank",
-      "muscles": ["core", "shoulders"],
-      "kcal_per_min": 4
-    },
-    {
-      "name": "Dumbbell curl",
-      "muscles": ["biceps"],
-      "kcal_per_set": 5,
-      "image": "images/curl.jpg"
+      "name": "Burpee",
+      "muscles": ["full body"],
+      "kcal_per_set": 10,
+      "steps": [
+        "Squat and place your hands on the floor",
+        "Jump your feet back into a plank",
+        "Jump your feet forward again",
+        "Jump up with your arms overhead"
+      ],
+      "media": [
+        {"type": "video", "title": "Demo", "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burpee.webm"}
+      ]
     }
   ]
 }
