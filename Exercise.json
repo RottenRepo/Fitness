@@ -1,1 +1,34 @@
-
+{
+  "exercises": [
+    {
+      "name": "Push-ups",
+      "muscles": ["chest", "triceps", "shoulders"],
+      "kcal_per_set": 6,
+      "details": "Keep your body in a straight line.",
+      "image": "images/pushups.jpg"
+    },
+    {
+      "name": "Running",
+      "muscles": ["legs", "cardio"],
+      "kcal_per_min": 10,
+      "details": "Steady pace. Log minutes per set."
+    },
+    {
+      "name": "Squats",
+      "muscles": ["quads", "glutes", "hamstrings"],
+      "kcal_per_min": 6,
+      "kcal_per_set": 9
+    },
+    {
+      "name": "Plank",
+      "muscles": ["core", "shoulders"],
+      "kcal_per_min": 4
+    },
+    {
+      "name": "Dumbbell curl",
+      "muscles": ["biceps"],
+      "kcal_per_set": 5,
+      "image": "images/curl.jpg"
+    }
+  ]
+}
