@@ -1,10 +1,52 @@
 {
   "foods": [
     {
-      "name": "Banana",
-      "per100g": { "kcal": 89, "protein": 1.1, "carbs": 22.8, "fat": 0.3, "fiber": 2.6, "sugar": 12.2 },
-      "pieceG": 118,
-      "image": "images/banana.jpg"
+      "name": "Raw Amla",
+      "per100g": { "kcal": 44, "protein": 0.9, "carbs": 10.2, "fat": 0.6, "fiber": 4.3 }
+    },
+    {
+      "name": "Black Salt",
+      "per100g": { "kcal": 0, "protein": 0, "carbs": 0, "fat": 0, "fiber": 0 }
+    },
+    {
+      "name": "Chana Sattu",
+      "per100g": { "kcal": 413, "protein": 26, "carbs": 64, "fat": 5, "fiber": 18 }
+    },
+    {
+      "name": "Halim Seeds (Garden Cress)",
+      "per100g": { "kcal": 454, "protein": 25, "carbs": 33, "fat": 24, "fiber": 8 }
+    },
+    {
+      "name": "Lemon Juice",
+      "per100g": { "kcal": 22, "protein": 0.4, "carbs": 6.9, "fat": 0.2, "fiber": 0.3 }
+    },
+    {
+      "name": "Pumpkin Seeds",
+      "per100g": { "kcal": 574, "protein": 30, "carbs": 15, "fat": 49, "fiber": 6 }
+    },
+    {
+      "name": "Walnuts",
+      "per100g": { "kcal": 654, "protein": 15.2, "carbs": 13.7, "fat": 65.2, "fiber": 6.7 },
+      "perPiece": { "kcal": 26, "protein": 0.6, "carbs": 0.5, "fat": 2.6 },
+      "pieceG": 4
+    },
+    {
+      "name": "Thick Poha (Raw)",
+      "per100g": { "kcal": 346, "protein": 6.6, "carbs": 77.3, "fat": 1.2, "fiber": 1.2 }
+    },
+    {
+      "name": "Ghee",
+      "per100g": { "kcal": 900, "protein": 0, "carbs": 0, "fat": 100 }
+    },
+    {
+      "name": "Curry/Mustard Leaves",
+      "per100g": { "kcal": 35, "protein": 2.6, "carbs": 6.4, "fat": 1, "fiber": 2.2 }
+    },
+    {
+      "name": "100% Atta Bread",
+      "per100g": { "kcal": 250, "protein": 11, "carbs": 43, "fat": 4, "fiber": 6 },
+      "perPiece": { "kcal": 75, "protein": 3.3, "carbs": 12.9, "fat": 1.2 },
+      "pieceG": 30
     },
     {
       "name": "Boiled egg",
@@ -13,22 +55,66 @@
       "image": "images/egg.jpg"
     },
     {
-      "name": "Cooked white rice",
-      "per100g": { "kcal": 130, "protein": 2.7, "carbs": 28, "fat": 0.3 }
+      "name": "Banana",
+      "per100g": { "kcal": 89, "protein": 1.1, "carbs": 22.8, "fat": 0.3, "fiber": 2.6, "sugar": 12.2 },
+      "pieceG": 118,
+      "image": "images/banana.jpg"
     },
     {
-      "name": "Roti",
-      "perPiece": { "kcal": 104, "protein": 3.1, "carbs": 18, "fat": 2.5, "fiber": 2 },
-      "pieceG": 40,
-      "image": "images/roti.jpg"
+      "name": "Plain Roasted Saunf (Fennel Seeds)",
+      "per100g": { "kcal": 345, "protein": 15.8, "carbs": 52.3, "fat": 14.9, "fiber": 39.8 }
     },
     {
-      "name": "Paneer",
-      "per100g": { "kcal": 265, "protein": 18, "carbs": 1.2, "fat": 20, "iron": 0.2 }
+      "name": "Raw White Rice",
+      "per100g": { "kcal": 365, "protein": 7.1, "carbs": 80, "fat": 0.7, "fiber": 1.3 }
     },
     {
-      "name": "Samosa",
-      "perPiece": { "kcal": 262, "protein": 4, "carbs": 24, "fat": 17 }
+      "name": "Raw Dal (Moong/Toor)",
+      "per100g": { "kcal": 348, "protein": 24.5, "carbs": 59.9, "fat": 1.2, "fiber": 16.3 }
+    },
+    {
+      "name": "Fresh Methi Leaves",
+      "per100g": { "kcal": 49, "protein": 4.4, "carbs": 6, "fat": 0.9, "fiber": 1.1 }
+    },
+    {
+      "name": "Raw Potato",
+      "per100g": { "kcal": 77, "protein": 2, "carbs": 17, "fat": 0.1, "fiber": 2.2 }
+    },
+    {
+      "name": "Curd (Whole Milk Yogurt)",
+      "per100g": { "kcal": 98, "protein": 4.3, "carbs": 3.4, "fat": 7.5, "fiber": 0 }
+    },
+    {
+      "name": "Carrot",
+      "per100g": { "kcal": 41, "protein": 0.9, "carbs": 9.6, "fat": 0.2, "fiber": 2.8 }
+    },
+    {
+      "name": "Cucumber",
+      "per100g": { "kcal": 15, "protein": 0.6, "carbs": 3.6, "fat": 0.1, "fiber": 0.5 }
+    },
+    {
+      "name": "Tomato",
+      "per100g": { "kcal": 18, "protein": 0.9, "carbs": 3.9, "fat": 0.2, "fiber": 1.2 }
+    },
+    {
+      "name": "Peanut Butter",
+      "per100g": { "kcal": 588, "protein": 25, "carbs": 20, "fat": 50, "fiber": 6 },
+      "perPiece": { "kcal": 94, "protein": 4, "carbs": 3.2, "fat": 8 },
+      "pieceG": 16
+    },
+    {
+      "name": "Protein Plus powder (Whey)",
+      "per100g": { "kcal": 380, "protein": 75, "carbs": 9, "fat": 5, "fiber": 0 },
+      "perPiece": { "kcal": 114, "protein": 22.5, "carbs": 2.7, "fat": 1.5 },
+      "pieceG": 30
+    },
+    {
+      "name": "Amul Gold Full-Cream Milk",
+      "per100g": { "kcal": 87, "protein": 3.3, "carbs": 5, "fat": 6, "fiber": 0 }
+    },
+    {
+      "name": "Jaggery Powder",
+      "per100g": { "kcal": 383, "protein": 0.4, "carbs": 98, "fat": 0.1, "fiber": 0 }
     }
   ]
 }
