@@ -1,48 +1,208 @@
 {
   "exercises": [
     {
-      "name": "Push Up",
-      "muscles": ["chest", "triceps", "shoulders"],
-      "kcal_per_set": 6,
+      "name": "Dumbbell Half-Curl",
+      "muscles": ["biceps", "forearms"],
+      "kcal_per_set": {
+        "base_estimate": 4,
+        "calculation_type": "external_weight",
+        "weight_modifier": "Add ~0.5 kcal per set for every 5kg of dumbbell weight used.",
+        "met_value": 3.0
+      },
       "steps": [
-        "Place your hands slightly wider than your shoulders",
-        "Keep your body straight from head to heels",
-        "Lower your chest towards the floor",
-        "Press back up"
+        "Stand or sit holding dumbbells by your sides with palms facing forward",
+        "Curl the dumbbells upwards but stop exactly halfway (when forearms are parallel to the floor)",
+        "Pause and squeeze your biceps to maximize time-under-tension",
+        "Lower the dumbbells slowly back to the starting position"
       ],
-      "tips": "Don't let your hips sag.",
+      "tips": "Do not use momentum. Keep your elbows pinned to your sides.",
+      "media": [
+        {"type": "image", "title": "Start position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bicep_Curl/0.jpg"},
+        {"type": "image", "title": "Mid/End position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bicep_Curl/1.jpg"}
+      ]
+    },
+    {
+      "name": "Lat Pulldown",
+      "muscles": ["lats", "biceps", "upper back", "rear deltoids"],
+      "kcal_per_set": {
+        "base_estimate": 6,
+        "calculation_type": "machine_weight",
+        "weight_modifier": "Add ~1 kcal per set for every 15kg of machine weight pulled.",
+        "met_value": 4.5
+      },
+      "steps": [
+        "Sit at the pulldown machine and adjust the knee pad to lock your legs in",
+        "Grip the bar slightly wider than shoulder-width apart",
+        "Lean back slightly and pull the bar down to your upper chest",
+        "Squeeze your shoulder blades together, then slowly return the bar to the top"
+      ],
+      "tips": "Avoid leaning back too far; use your lats to pull, not your bodyweight.",
+      "media": [
+        {"type": "image", "title": "Start position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lat_Pulldown/0.jpg"},
+        {"type": "image", "title": "End position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lat_Pulldown/1.jpg"}
+      ]
+    },
+    {
+      "name": "Seated Machine Row",
+      "muscles": ["middle back", "lats", "biceps", "traps"],
+      "kcal_per_set": {
+        "base_estimate": 6,
+        "calculation_type": "machine_weight",
+        "weight_modifier": "Add ~1 kcal per set for every 15kg of machine weight pulled.",
+        "met_value": 4.5
+      },
+      "steps": [
+        "Sit on the machine with your chest resting firmly against the front pad",
+        "Grasp the handles with your preferred grip",
+        "Pull the handles towards your torso while squeezing your shoulder blades together",
+        "Slowly extend your arms back to the starting position without letting the weight stack drop"
+      ],
+      "media": [
+        {"type": "image", "title": "Start position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Machine_Row/0.jpg"},
+        {"type": "image", "title": "End position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Machine_Row/1.jpg"}
+      ]
+    },
+    {
+      "name": "Machine Chest Fly",
+      "muscles": ["chest", "anterior deltoids"],
+      "kcal_per_set": {
+        "base_estimate": 5,
+        "calculation_type": "machine_weight",
+        "weight_modifier": "Add ~0.5 kcal per set for every 10kg of machine weight.",
+        "met_value": 3.5
+      },
+      "steps": [
+        "Adjust the seat so the handles are at chest level",
+        "Sit with your back flat against the pad and grip the handles with a slight bend in your elbows",
+        "Squeeze your chest to bring the handles together in front of you",
+        "Slowly reverse the motion until you feel a stretch in your chest"
+      ],
+      "tips": "Keep your chest puffed out and shoulders pinned back.",
+      "media": [
+        {"type": "image", "title": "Start position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pec_Deck_Fly/0.jpg"},
+        {"type": "image", "title": "End position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pec_Deck_Fly/1.jpg"}
+      ]
+    },
+    {
+      "name": "Seated Leg Extension",
+      "muscles": ["quadriceps"],
+      "kcal_per_set": {
+        "base_estimate": 5,
+        "calculation_type": "machine_weight",
+        "weight_modifier": "Add ~1 kcal per set for every 20kg of machine weight lifted.",
+        "met_value": 4.0
+      },
+      "steps": [
+        "Sit on the machine with your back flat and the pad resting just above your ankles",
+        "Hold the side handles to keep your body securely in the seat",
+        "Extend your legs fully to lift the weight, squeezing your quads at the top",
+        "Lower the weight slowly with control to the starting position"
+      ],
+      "media": [
+        {"type": "image", "title": "Start position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Extension/0.jpg"},
+        {"type": "image", "title": "End position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Extension/1.jpg"}
+      ]
+    },
+    {
+      "name": "Dumbbell Lateral Raise",
+      "muscles": ["lateral deltoids"],
+      "kcal_per_set": {
+        "base_estimate": 4,
+        "calculation_type": "external_weight",
+        "weight_modifier": "Add ~0.5 kcal per set for every 5kg of dumbbell weight used.",
+        "met_value": 3.0
+      },
+      "steps": [
+        "Stand tall holding a dumbbell in each hand by your sides",
+        "Keeping a slight bend in your elbows, raise your arms straight out to the sides",
+        "Stop when your arms are parallel to the floor (shoulder height)",
+        "Slowly lower the dumbbells back to your sides"
+      ],
+      "tips": "Lead with your elbows and avoid swinging your torso to lift the weight.",
+      "media": [
+        {"type": "image", "title": "Start position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lateral_Raise/0.jpg"},
+        {"type": "image", "title": "End position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lateral_Raise/1.jpg"}
+      ]
+    },
+    {
+      "name": "Pushup on Knee",
+      "muscles": ["chest", "triceps", "anterior deltoids"],
+      "kcal_per_set": {
+        "base_estimate": 5,
+        "calculation_type": "bodyweight_percentage",
+        "weight_modifier": "You are lifting approx. 50-55% of your total body weight. Burns ~0.07 kcal per kg of bodyweight per set.",
+        "met_value": 4.0
+      },
+      "steps": [
+        "Start on your hands and knees, with hands placed slightly wider than shoulder-width",
+        "Walk your hands forward so your body forms a straight line from your head to your knees",
+        "Lower your chest towards the floor by bending your elbows",
+        "Push through your palms to return to the starting position"
+      ],
+      "media": [
+        {"type": "image", "title": "Start position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kneeling_Pushup/0.jpg"},
+        {"type": "image", "title": "End position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kneeling_Pushup/1.jpg"}
+      ]
+    },
+    {
+      "name": "Pushup on Feet",
+      "muscles": ["chest", "triceps", "anterior deltoids", "core"],
+      "kcal_per_set": {
+        "base_estimate": 8,
+        "calculation_type": "bodyweight_percentage",
+        "weight_modifier": "You are lifting approx. 65-70% of your total body weight. Burns ~0.11 kcal per kg of bodyweight per set.",
+        "met_value": 5.0
+      },
+      "steps": [
+        "Place your hands on the floor slightly wider than your shoulders",
+        "Extend your legs back so you are balanced on your hands and toes",
+        "Keep your body in a rigid, straight line from head to heels",
+        "Lower your body until your chest is just above the floor, then push back up"
+      ],
       "media": [
         {"type": "image", "title": "Start position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/0.jpg"},
         {"type": "image", "title": "End position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/1.jpg"}
       ]
     },
     {
-      "name": "Bodyweight Squat",
-      "muscles": ["quadriceps", "glutes"],
-      "kcal_per_set": 7,
+      "name": "Squats",
+      "muscles": ["quadriceps", "glutes", "hamstrings", "core"],
+      "kcal_per_set": {
+        "base_estimate": 12,
+        "calculation_type": "bodyweight_and_external_weight",
+        "weight_modifier": "Burns ~0.15 kcal per kg of bodyweight + ~1.5 kcal for every 20kg of external weight (barbell/dumbbells) per set.",
+        "met_value": 6.0
+      },
       "steps": [
-        "Stand with your feet shoulder-width apart",
-        "Push your hips back and bend your knees",
-        "Go down as far as you comfortably can",
-        "Stand back up through your heels"
+        "Stand with your feet slightly wider than shoulder-width apart (hold weights if using)",
+        "Engage your core, push your hips back, and bend your knees as if sitting in a chair",
+        "Lower yourself until your thighs are at least parallel to the floor",
+        "Drive through your heels to stand back up to the starting position"
       ],
+      "tips": "Keep your chest up and ensure your knees track over your toes, not caving inward.",
       "media": [
-        {"type": "image", "title": "Start position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Squat/0.jpg"},
-        {"type": "image", "title": "End position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Squat/1.jpg"}
+        {"type": "image", "title": "Start position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Squat/0.jpg"},
+        {"type": "image", "title": "End position", "url": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Squat/1.jpg"}
       ]
     },
     {
-      "name": "Burpee",
-      "muscles": ["full body"],
-      "kcal_per_set": 10,
+      "name": "Walking on Treadmill",
+      "muscles": ["calves", "quadriceps", "hamstrings", "glutes", "cardiovascular system"],
+      "kcal_per_minute": {
+        "base_estimate": 6,
+        "calculation_type": "bodyweight_speed_incline",
+        "weight_modifier": "Kcal/min = [(0.1 * speed) + (1.8 * speed * fractional_incline) + 3.5] * (bodyweight in kg) / 200.",
+        "met_value": "3.5 to 7.0 depending on speed and incline"
+      },
       "steps": [
-        "Squat and place your hands on the floor",
-        "Jump your feet back into a plank",
-        "Jump your feet forward again",
-        "Jump up with your arms overhead"
+        "Step onto the sides of the treadmill, attach the safety clip, and hit start",
+        "Set the speed to a comfortable walking pace (e.g., 4-6 km/h) and step onto the belt",
+        "Optionally increase the incline to simulate hills and increase caloric burn",
+        "Walk with an upright posture, letting your arms swing naturally"
       ],
+      "tips": "Avoid holding onto the handrails, as this reduces the amount of calories you burn and alters natural biomechanics.",
       "media": [
-        {"type": "video", "title": "Demo", "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Burpee.webm"}
+        {"type": "video", "title": "Treadmill Walk Demo", "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Treadmill_walking.webm"}
       ]
     }
   ]
